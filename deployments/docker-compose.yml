@@ -1,0 +1,23 @@
+# Blade Control portal. Run from the repository root:
+#   BLADE_HOSTS=portal.example.com,192.168.1.10 docker compose -f deployments/docker-compose.yml up -d --build
+# BLADE_HOSTS must list every DNS name / IP address that clients and browsers
+# will use to reach the portal; they are written into the portal certificate.
+# NOTE: not yet tested in the project's development sandbox (no Docker there).
+services:
+  blade-server:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: blade-control-server:local
+    restart: unless-stopped
+    environment:
+      BLADE_HOSTS: ${BLADE_HOSTS:?set BLADE_HOSTS to the portal's DNS name(s) and/or IP(s)}
+    ports:
+      - "${BLADE_PORT:-8443}:8443"
+    volumes:
+      - blade-data:/data
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+volumes:
+  blade-data:
