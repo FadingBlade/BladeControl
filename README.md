@@ -10,7 +10,7 @@
 
 ---
 
-**Self-hosted, agent-based infrastructure management by Fading Blade.**
+*A self-hosted infrastructure monitoring platform built around a central portal and lightweight device agents, with remote administration planned for later milestones.
 
 Install one portal, enroll lightweight clients on your computers and servers, and see them all from one web interface. There is no Fading Blade cloud, account, relay, license server, or telemetry: you run the portal, and clients connect outbound to the portal *you* choose, after verifying its identity.
 
@@ -62,17 +62,9 @@ The portal uses its own private CA, so your browser will warn about the certific
 
 The source is licensed under the **GNU AGPL-3.0** (see [LICENSE](LICENSE)). The AGPL is an OSI-approved open-source license and does not permit extra field-of-use restrictions; if Fading Blade later wants restrictions beyond copyleft, that requires a different license and agreement from contributors. The Fading Blade name and branding are **not** licensed by the AGPL; see [TRADEMARKS.md](TRADEMARKS.md).
 
-
 ---
 
-<div align="center">
-
-**A Fading Blade project**
-
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
-
-</div>
-
+---
 
 ---
 
