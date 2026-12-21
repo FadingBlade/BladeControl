@@ -10,16 +10,6 @@
 
 ---
 
-<div align="center">
-
-**FADING BLADE · SOFTWARE**
-
-[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BladeControl) · [Report an issue](https://github.com/FadingBlade/BladeControl/issues)
-
-</div>
-
----
-
 **Self-hosted, agent-based infrastructure management by Fading Blade.**
 
 Install one portal, enroll lightweight clients on your computers and servers, and see them all from one web interface. There is no Fading Blade cloud, account, relay, license server, or telemetry: you run the portal, and clients connect outbound to the portal *you* choose, after verifying its identity.
