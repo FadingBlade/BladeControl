@@ -1,4 +1,4 @@
-# Blade Control
+# BladeControl
 
 <div align="center">
 
@@ -10,11 +10,7 @@
 
 ---
 
-*A self-hosted infrastructure monitoring platform built around a central portal and lightweight device agents, with remote administration planned for later milestones.
-
-Install one portal, enroll lightweight clients on your computers and servers, and see them all from one web interface. There is no Fading Blade cloud, account, relay, license server, or telemetry: you run the portal, and clients connect outbound to the portal *you* choose, after verifying its identity.
-
-> **Status: early development (milestone 1, "vertical slice").** Blade Control is **monitoring and inventory only** right now. Remote terminal, file, service, process and container management, gateways, SNMP/SSH, and multi-user permissions are **not implemented yet**; see [ROADMAP.md](docs/ROADMAP.md) for exactly what works and what is planned. Nothing in the UI is mocked: every number comes from a real enrolled client.
+A self-hosted infrastructure monitoring platform built around a central portal and lightweight device agents, with remote administration planned for later milestones.
 
 ## What works today
 
@@ -68,10 +64,12 @@ The source is licensed under the **GNU AGPL-3.0** (see [LICENSE](LICENSE)). The 
 
 ---
 
+---
+
 <div align="center">
 
-**A Fading Blade project**
+**FADING BLADE · SOFTWARE**
 
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
 </div>
