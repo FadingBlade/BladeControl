@@ -60,12 +60,6 @@ The source is licensed under the **GNU AGPL-3.0** (see [LICENSE](LICENSE)). The 
 
 ---
 
----
-
----
-
----
-
 <div align="center">
 
 **FADING BLADE · SOFTWARE**
