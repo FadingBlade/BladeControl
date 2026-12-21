@@ -73,3 +73,13 @@ The source is licensed under the **GNU AGPL-3.0** (see [LICENSE](LICENSE)). The 
 [Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
 </div>
+
+---
+
+<div align="center">
+
+**FADINGBLADE · SOFTWARE**
+
+[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+
+</div>
